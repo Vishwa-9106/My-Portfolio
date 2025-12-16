@@ -22,6 +22,14 @@ const Projects = () => {
       live:"https://workpay.vercel.app/",
       gradient: "from-cyan-500 to-blue-500",
     },
+    {
+      title: "MediaMind",
+      description: "MediaMind is a platform that helps you manage your media content and track your media production.                                                                                         ",
+      tags: ["React","Node.js","MongoDB","Gemini Api","Supabase"],
+      code:"https://github.com/Vishwa-9106/MediaMind-AI",
+      live:"https://mediamind.vercel.app/",
+      gradient: "from-cyan-500 to-blue-500",
+    },
   ];
 
   return (
